@@ -5,20 +5,21 @@
     "icon": "http://intranet.boliche.cl/favicon.ico",
     "slug": "intranet-boliche",
     "status": "down",
-    "uptime": "90.93%",
+    "uptime": "90.88%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "56.09%",
-    "time": 6474,
-    "timeDay": 19844,
-    "timeWeek": 19634,
-    "timeMonth": 17681,
-    "timeYear": 8549,
+    "uptimeYear": "55.83%",
+    "time": 6511,
+    "timeDay": 19389,
+    "timeWeek": 19525,
+    "timeMonth": 17667,
+    "timeYear": 8600,
     "dailyMinutesDown": {
       "2026-01-28": 58,
       "2026-03-22": 35,
-      "2026-12-22": 342,
+      "2026-12-23": 296,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -187,7 +188,7 @@
     "icon": "https://odinback.thunderlabs.cl/favicon.ico",
     "slug": "odin",
     "status": "down",
-    "uptime": "25.92%",
+    "uptime": "25.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -198,7 +199,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-22": 342,
+      "2026-12-23": 296,
+      "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -561,8 +563,7 @@
       "2025-12-27": 1440,
       "2025-12-26": 1440,
       "2025-12-25": 1440,
-      "2025-12-24": 1440,
-      "2025-12-23": 1440
+      "2025-12-24": 1440
     }
   }
 ]
